@@ -1,0 +1,13 @@
+{
+  "id": "text-tool-shed-unicode",
+  "name": "Text Tool Shed: Conversor Unicode",
+  "description": "Consulta puntos de código, bytes UTF-8, entidades HTML y escapes de un carácter. Gratis y sin registro. La interfaz está en inglés y ruso.",
+  "categories": "tools",
+  "tags": [
+    "unicode",
+    "html",
+    "text"
+  ],
+  "documentation": "https://texttoolshed.com/unicode-converter/",
+  "price": "free"
+}
