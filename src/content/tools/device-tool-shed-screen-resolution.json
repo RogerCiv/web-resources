@@ -1,0 +1,13 @@
+{
+  "id": "device-tool-shed-screen-resolution",
+  "name": "Device Tool Shed Screen Resolution Checker",
+  "description": "Consulta las dimensiones de la pantalla, el tamaño de la ventana y la densidad de píxeles del dispositivo real al comprobar un diseño adaptable. Disponible gratuitamente en el navegador.",
+  "categories": "tools",
+  "tags": [
+    "frontend",
+    "responsive",
+    "browser"
+  ],
+  "documentation": "https://devicetoolshed.com/screen-resolution/",
+  "price": "free"
+}
