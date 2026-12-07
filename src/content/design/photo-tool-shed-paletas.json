@@ -1,0 +1,13 @@
+{
+  "id": "photo-tool-shed-paletas",
+  "name": "Photo Tool Shed: Paletas de colores",
+  "description": "Extrae una paleta de una foto y copia sus colores para una interfaz web. La imagen se procesa en el navegador. Disponible en inglés y ruso.",
+  "categories": "design",
+  "tags": [
+    "color-palette",
+    "color-tools",
+    "browser"
+  ],
+  "documentation": "https://phototoolshed.com/color-palette-generator/",
+  "price": "free"
+}
