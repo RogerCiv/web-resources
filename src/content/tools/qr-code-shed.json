@@ -1,0 +1,13 @@
+{
+  "id": "qr-code-shed",
+  "name": "QR Code Shed",
+  "description": "Genera códigos QR de forma local, exporta lotes desde CSV y escanea una imagen para comprobar su contenido.",
+  "categories": "tools",
+  "tags": [
+    "qr",
+    "svg",
+    "productivity"
+  ],
+  "documentation": "https://qrcodeshed.com/",
+  "price": "free"
+}
