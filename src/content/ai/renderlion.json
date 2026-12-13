@@ -1,0 +1,9 @@
+{
+  "id": "renderlion",
+  "name": "RenderLion",
+  "description": "Convierte un guion, una idea o una página web en un video con narración generada por IA. Permite editar cada escena en el navegador. Los videos del plan gratuito llevan marca de agua.",
+  "categories": "ai",
+  "tags": ["video-generation", "text-to-speech", "editing", "multimedia"],
+  "documentation": "https://renderlion.com/",
+  "price": "freemium"
+}
