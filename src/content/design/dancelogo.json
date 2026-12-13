@@ -1,0 +1,9 @@
+{
+  "id": "dancelogo",
+  "name": "DanceLogo",
+  "description": "Anima logotipos, iconos e imágenes en el navegador para crear intros o GIF. Permite guardar y previsualizar proyectos gratis. La descarga requiere una licencia de pago.",
+  "categories": "design",
+  "tags": ["logos", "animation", "branding", "gif"],
+  "documentation": "https://dancelogo.com/",
+  "price": "freemium"
+}
